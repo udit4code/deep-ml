@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:50:30.443Z",
+  "generated_at": "2026-11-28T18:52:08.255Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1428,6 +1428,19 @@
       "last_pushed_at": "2026-11-28T18:50:24.142Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1387": {
+      "kind": "problem",
+      "id": "1387",
+      "title": "Looped Transformer Stack Forward Pass",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1387",
+      "path": "problems/1387-looped-transformer-stack-forward-pass",
+      "first_solved_at": "2026-11-28T18:52:07.577Z",
+      "last_pushed_at": "2026-11-28T18:52:07.577Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
