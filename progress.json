@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:17:33.073Z",
+  "generated_at": "2026-11-28T18:21:39.163Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1350,6 +1350,19 @@
       "last_pushed_at": "2026-11-28T18:17:32.424Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:916": {
+      "kind": "problem",
+      "id": "916",
+      "title": "Implement Triplet Loss",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/916",
+      "path": "problems/0916-implement-triplet-loss",
+      "first_solved_at": "2026-11-28T18:21:38.424Z",
+      "last_pushed_at": "2026-11-28T18:21:38.424Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
