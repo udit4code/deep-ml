@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:21:39.163Z",
+  "generated_at": "2026-11-28T18:26:17.856Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1360,9 +1360,9 @@
       "url": "https://www.deep-ml.com/problems/916",
       "path": "problems/0916-implement-triplet-loss",
       "first_solved_at": "2026-11-28T18:21:38.424Z",
-      "last_pushed_at": "2026-11-28T18:21:38.424Z",
+      "last_pushed_at": "2026-11-28T18:26:17.126Z",
       "language": "python",
-      "lines": 19
+      "lines": 18
     }
   }
 }
