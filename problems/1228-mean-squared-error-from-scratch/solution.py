@@ -12,7 +12,7 @@ def mse(pred, target):
         float: Mean of squared differences.
     """
     pred = torch.tensor(pred)
-    target = torch.tensor(target)
+    target = torch.tensor(target, dtype=pred.dtype, device=pred.device)
 
     squared_error = (pred - target) ** 2
 

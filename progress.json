@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:48:23.662Z",
+  "generated_at": "2026-11-28T18:49:18.817Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1412,7 +1412,7 @@
       "url": "https://www.deep-ml.com/problems/1228",
       "path": "problems/1228-mean-squared-error-from-scratch",
       "first_solved_at": "2026-11-28T18:48:23.005Z",
-      "last_pushed_at": "2026-11-28T18:48:23.005Z",
+      "last_pushed_at": "2026-11-28T18:49:17.997Z",
       "language": "python",
       "lines": 20
     }
