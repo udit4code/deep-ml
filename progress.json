@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:46:19.585Z",
+  "generated_at": "2026-11-28T18:48:23.662Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1400,6 +1400,19 @@
       "path": "problems/1218-count-parameters-of-a-sequential-model",
       "first_solved_at": "2026-11-28T18:46:18.699Z",
       "last_pushed_at": "2026-11-28T18:46:18.699Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:1228": {
+      "kind": "problem",
+      "id": "1228",
+      "title": "Mean Squared Error from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1228",
+      "path": "problems/1228-mean-squared-error-from-scratch",
+      "first_solved_at": "2026-11-28T18:48:23.005Z",
+      "last_pushed_at": "2026-11-28T18:48:23.005Z",
       "language": "python",
       "lines": 20
     }
