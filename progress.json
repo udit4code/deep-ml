@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:52:08.255Z",
+  "generated_at": "2026-11-28T18:55:12.845Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1441,6 +1441,19 @@
       "last_pushed_at": "2026-11-28T18:52:07.577Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:507": {
+      "kind": "problem",
+      "id": "507",
+      "title": "Detecting Benchmark Contamination in Training Data",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/507",
+      "path": "problems/0507-detecting-benchmark-contamination-in-training-data",
+      "first_solved_at": "2026-11-28T18:55:12.195Z",
+      "last_pushed_at": "2026-11-28T18:55:12.195Z",
+      "language": "python",
+      "lines": 80
     }
   }
 }
