@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:55:12.845Z",
+  "generated_at": "2026-12-14T19:29:32.344Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1454,6 +1454,19 @@
       "last_pushed_at": "2026-11-28T18:55:12.195Z",
       "language": "python",
       "lines": 80
+    },
+    "problem:986": {
+      "kind": "problem",
+      "id": "986",
+      "title": "Average Negative Log-Likelihood for Bigram Model",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/986",
+      "path": "problems/0986-average-negative-log-likelihood-for-bigram-model",
+      "first_solved_at": "2026-12-14T19:29:31.471Z",
+      "last_pushed_at": "2026-12-14T19:29:31.471Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
