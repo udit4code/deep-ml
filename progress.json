@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:47:46.373Z",
+  "generated_at": "2026-12-18T14:51:16.666Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1571,6 +1571,19 @@
       "last_pushed_at": "2026-12-18T14:47:45.455Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1153": {
+      "kind": "problem",
+      "id": "1153",
+      "title": "Normalize a Terminal Path (cd + pwd)",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1153",
+      "path": "problems/1153-normalize-a-terminal-path-cd-pwd",
+      "first_solved_at": "2026-12-18T14:51:15.897Z",
+      "last_pushed_at": "2026-12-18T14:51:15.897Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
