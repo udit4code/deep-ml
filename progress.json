@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:28:25.624Z",
+  "generated_at": "2026-12-18T14:30:30.651Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1519,6 +1519,19 @@
       "last_pushed_at": "2026-12-18T14:28:24.757Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:2343": {
+      "kind": "problem",
+      "id": "2343",
+      "title": "A Model Registry: Gated Promotion, Rollback and an Audit Log",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/2343",
+      "path": "problems/2343-a-model-registry-gated-promotion-rollback-and-an-audit-log",
+      "first_solved_at": "2026-12-18T14:30:29.697Z",
+      "last_pushed_at": "2026-12-18T14:30:29.697Z",
+      "language": "python",
+      "lines": 89
     }
   }
 }
