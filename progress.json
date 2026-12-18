@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:26:18.489Z",
+  "generated_at": "2026-12-18T14:28:25.624Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1506,6 +1506,19 @@
       "last_pushed_at": "2026-12-18T14:26:17.768Z",
       "language": "python",
       "lines": 79
+    },
+    "problem:2130": {
+      "kind": "problem",
+      "id": "2130",
+      "title": "Streaming JSON Lines Aggregation in Constant Memory",
+      "difficulty": "medium",
+      "category": "Software Engineering",
+      "url": "https://www.deep-ml.com/problems/2130",
+      "path": "problems/2130-streaming-json-lines-aggregation-in-constant-memory",
+      "first_solved_at": "2026-12-18T14:28:24.757Z",
+      "last_pushed_at": "2026-12-18T14:28:24.757Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
