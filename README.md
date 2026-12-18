@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**119** solved · 116 problems · 2 labs · 1 math · 0 intuition
+**120** solved · 116 problems · 3 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -134,6 +134,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Build a Tokenizer for Language Modeling](https://www.deep-ml.com/labs/19) | medium | 2026-07-11 | [solution](labs/0019-build-a-tokenizer-for-language-modeling) |
+| [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-18 | [solution](labs/0010-design-your-own-attention-mechanism) |
 | [MNIST: Tinygrad Data Transform](https://www.deep-ml.com/labs/30) | medium | 2026-06-09 | [solution](labs/0030-mnist-tinygrad-data-transform) |
 
 ## Math
