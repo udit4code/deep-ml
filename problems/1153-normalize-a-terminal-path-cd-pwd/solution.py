@@ -10,7 +10,7 @@ def normalize_path_helper(cwd, dest, home, env):
     else:
         expanded = dest
 
-    # 2. Expand '$NAME' components before normalization (can contain '/', '.', '..').
+    # Step 2 : Expand '$NAME' components before normalization (can contain '/', '.', '..').
     raw_parts = expanded.split("/")
     expanded_parts = []
     for part in raw_parts:
@@ -24,7 +24,7 @@ def normalize_path_helper(cwd, dest, home, env):
 
     rebuilt = "/".join(expanded_parts)
 
-    # 3. Determine whether the result is anchored at '/' or relative to cwd.
+    # Step 3 : Determine whether the result is anchored at '/' or relative to cwd.
     if rebuilt.startswith("/"):
         base_parts = []
         target_parts = rebuilt.split("/")
@@ -32,7 +32,7 @@ def normalize_path_helper(cwd, dest, home, env):
         base_parts = [p for p in cwd.split("/") if p and p != "."]
         target_parts = rebuilt.split("/")
 
-    # 4. Normalize '.', '..', empty segments (collapsed slashes), and root clamping.
+    # Step 4 : Normalize '.', '..', empty segments (collapsed slashes), and root clamping.
     stack = list(base_parts)
     for part in target_parts:
         if part == "" or part == ".":
