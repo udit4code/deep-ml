@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:17:47.301Z",
+  "generated_at": "2026-12-18T14:22:53.759Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1480,6 +1480,19 @@
       "last_pushed_at": "2026-12-18T14:17:46.058Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1186": {
+      "kind": "problem",
+      "id": "1186",
+      "title": "Number of Islands (Grid Connected Components)",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1186",
+      "path": "problems/1186-number-of-islands-grid-connected-components",
+      "first_solved_at": "2026-12-18T14:22:52.882Z",
+      "last_pushed_at": "2026-12-18T14:22:52.882Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
