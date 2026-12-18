@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:39:55.675Z",
+  "generated_at": "2026-12-18T14:47:38.549Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1558,6 +1558,19 @@
       "last_pushed_at": "2026-12-18T14:39:54.819Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:1141": {
+      "kind": "problem",
+      "id": "1141",
+      "title": "Count Words Appearing Exactly Once in Each of Two Lists",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1141",
+      "path": "problems/1141-count-words-appearing-exactly-once-in-each-of-two-lists",
+      "first_solved_at": "2026-12-18T14:47:37.729Z",
+      "last_pushed_at": "2026-12-18T14:47:37.729Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
