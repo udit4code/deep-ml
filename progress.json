@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:22:53.759Z",
+  "generated_at": "2026-12-18T14:26:18.489Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1493,6 +1493,19 @@
       "last_pushed_at": "2026-12-18T14:22:52.882Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:252": {
+      "kind": "problem",
+      "id": "252",
+      "title": "Data Quality Scoring for ML Pipelines",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/252",
+      "path": "problems/0252-data-quality-scoring-for-ml-pipelines",
+      "first_solved_at": "2026-12-18T14:26:17.768Z",
+      "last_pushed_at": "2026-12-18T14:26:17.768Z",
+      "language": "python",
+      "lines": 79
     }
   }
 }
