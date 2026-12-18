@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:30:30.651Z",
+  "generated_at": "2026-12-18T14:33:04.714Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1532,6 +1532,19 @@
       "last_pushed_at": "2026-12-18T14:30:29.697Z",
       "language": "python",
       "lines": 89
+    },
+    "problem:2347": {
+      "kind": "problem",
+      "id": "2347",
+      "title": "Export a Model to TorchScript and Check the Artifact Matches Before Shipping",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/2347",
+      "path": "problems/2347-export-a-model-to-torchscript-and-check-the-artifact-matches-before-shipping",
+      "first_solved_at": "2026-12-18T14:33:03.686Z",
+      "last_pushed_at": "2026-12-18T14:33:03.686Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }

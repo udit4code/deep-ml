@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**118** solved · 115 problems · 2 labs · 1 math · 0 intuition
+**119** solved · 116 problems · 2 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -87,6 +87,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Detecting Benchmark Contamination in Training Data](https://www.deep-ml.com/problems/507) | medium | 2026-11-28 | [solution](problems/0507-detecting-benchmark-contamination-in-training-data) |
 | [Efficient Task Switching with LoRA Weight Swapping](https://www.deep-ml.com/problems/871) | medium | 2026-10-13 | [solution](problems/0871-efficient-task-switching-with-lora-weight-swapping) |
 | [Estimate KV Cache Size from Model Config](https://www.deep-ml.com/problems/418) | medium | 2026-10-05 | [solution](problems/0418-estimate-kv-cache-size-from-model-config) |
+| [Export a Model to TorchScript and Check the Artifact Matches Before Shipping](https://www.deep-ml.com/problems/2347) | medium | 2026-12-18 | [solution](problems/2347-export-a-model-to-torchscript-and-check-the-artifact-matches-before-shipping) |
 | [GPT FeedForward Block (Linear-GELU-Linear)](https://www.deep-ml.com/problems/1007) | medium | 2026-09-17 | [solution](problems/1007-gpt-feedforward-block-linear-gelu-linear) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-11-28 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Graph Reachability via Distance-Threshold Connections](https://www.deep-ml.com/problems/1245) | medium | 2026-10-21 | [solution](problems/1245-graph-reachability-via-distance-threshold-connections) |
