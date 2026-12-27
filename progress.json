@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:46:57.568Z",
+  "generated_at": "2026-12-27T09:48:35.643Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1610,6 +1610,19 @@
       "last_pushed_at": "2026-12-27T08:46:56.655Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1254": {
+      "kind": "problem",
+      "id": "1254",
+      "title": "Asymmetric Uniform Quantization with Zero-Point",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1254",
+      "path": "problems/1254-asymmetric-uniform-quantization-with-zero-point",
+      "first_solved_at": "2026-12-27T09:48:34.834Z",
+      "last_pushed_at": "2026-12-27T09:48:34.834Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }

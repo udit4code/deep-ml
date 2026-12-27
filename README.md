@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**124** solved · 120 problems · 3 labs · 1 math · 0 intuition
+**125** solved · 121 problems · 3 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-01-14 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Word Error Rate by Edit Distance](https://www.deep-ml.com/problems/1440) | easy | 2026-10-05 | [solution](problems/1440-word-error-rate-by-edit-distance) |
 | [A Model Registry: Gated Promotion, Rollback and an Audit Log](https://www.deep-ml.com/problems/2343) | medium | 2026-12-18 | [solution](problems/2343-a-model-registry-gated-promotion-rollback-and-an-audit-log) |
+| [Asymmetric Uniform Quantization with Zero-Point](https://www.deep-ml.com/problems/1254) | medium | 2026-12-27 | [solution](problems/1254-asymmetric-uniform-quantization-with-zero-point) |
 | [Best Meeting Point on a 2D Grid](https://www.deep-ml.com/problems/1085) | medium | 2026-11-28 | [solution](problems/1085-best-meeting-point-on-a-2d-grid) |
 | [BLEU Score for Text Generation](https://www.deep-ml.com/problems/321) | medium | 2026-05-09 | [solution](problems/0321-bleu-score-for-text-generation) |
 | [Build a Simple ETL Pipeline (MLOps)](https://www.deep-ml.com/problems/187) | medium | 2026-01-16 | [solution](problems/0187-build-a-simple-etl-pipeline-mlops) |
