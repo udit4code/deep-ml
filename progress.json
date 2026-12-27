@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:28:37.959Z",
+  "generated_at": "2026-12-27T08:46:57.568Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1597,6 +1597,19 @@
       "last_pushed_at": "2026-12-23T18:28:37.047Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:294": {
+      "kind": "problem",
+      "id": "294",
+      "title": "Implement INT8 Quantization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/294",
+      "path": "problems/0294-implement-int8-quantization",
+      "first_solved_at": "2026-12-27T08:46:56.655Z",
+      "last_pushed_at": "2026-12-27T08:46:56.655Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
