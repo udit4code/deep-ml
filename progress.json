@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:40:55.609Z",
+  "generated_at": "2026-12-28T18:42:10.436Z",
   "items": {
     "problem:1057": {
       "kind": "problem",
@@ -1633,9 +1633,9 @@
       "url": "https://www.deep-ml.com/problems/1812",
       "path": "problems/1812-hierarchical-softmax-over-a-huffman-tree",
       "first_solved_at": "2026-12-28T18:40:54.002Z",
-      "last_pushed_at": "2026-12-28T18:40:54.002Z",
+      "last_pushed_at": "2026-12-28T18:42:09.465Z",
       "language": "python",
-      "lines": 99
+      "lines": 146
     }
   }
 }
